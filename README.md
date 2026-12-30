@@ -38,7 +38,7 @@ Windows (x64) için **.NET Framework 4.7.2** WinForms tabanlı, **Orion Module**
 Visual Studio 2022+ veya MSBuild ile kendiniz derlemek için:
 
 ```powershell
-git clone https://github.com/trikoliban/toprak-executor.git
+git clone https://github.com/srt1s/toprak-executor.git
 cd toprak-executor
 msbuild "toprak executor.csproj" /p:Configuration=Release /t:Build
 ```
