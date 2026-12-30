@@ -1,0 +1,12 @@
+# Visual Studio / MSBuild artifacts
+bin/Debug/
+bin/Release/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Runtime / user-specific Orion workspace data
+bin/Orion/Workspace/
+bin/Orion/autoexec/
